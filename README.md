@@ -6,7 +6,7 @@
 
 | Total Problems | Topics |
 |---|---|
-| 30 | 16 |
+| 31 | 16 |
 
 ---
 
@@ -16,13 +16,13 @@
 - [bitmasks](#bitmasks) (1)
 - [brute force](#brute-force) (5)
 - [constructive algorithms](#constructive-algorithms) (2)
-- [data structures](#data-structures) (1)
+- [data structures](#data-structures) (2)
 - [dfs and similar](#dfs-and-similar) (1)
 - [dp](#dp) (2)
 - [dsu](#dsu) (1)
 - [games](#games) (2)
 - [greedy](#greedy) (13)
-- [implementation](#implementation) (9)
+- [implementation](#implementation) (10)
 - [math](#math) (12)
 - [number theory](#number-theory) (2)
 - [sortings](#sortings) (6)
@@ -65,6 +65,7 @@
 | # | Problem | Difficulty | Solution |
 |---|---------|------------|----------|
 | 2242B | [Predominant Frequency Division](https://codeforces.com/contest/2242/problem/B) | 1000 | [C++20 (GCC 13-64)](https://github.com/jipal5212-wq/CF-DAILY/blob/HEAD/2242/B%20-%20Predominant%20Frequency%20Division/solution.cpp) |
+| 2289B | [Problem from Chebarkul](https://codeforces.com/contest/2289/problem/B) | Unrated | [C++20 (GCC 13-64)](https://github.com/jipal5212-wq/CF-DAILY/blob/HEAD/2289/B%20-%20Problem%20from%20Chebarkul/solution.cpp) |
 
 ### dfs and similar
 
@@ -123,6 +124,7 @@
 | 2250A | [Threshold Movement](https://codeforces.com/contest/2250/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/jipal5212-wq/CF-DAILY/blob/HEAD/2250/A%20-%20Threshold%20Movement/solution.cpp) |
 | 2254A | [Riptide](https://codeforces.com/contest/2254/problem/A) | 800 | [C++20 (GCC 13-64)](https://github.com/jipal5212-wq/CF-DAILY/blob/HEAD/2254/A%20-%20Riptide/solution.cpp) |
 | 2254B | [Evanescent](https://codeforces.com/contest/2254/problem/B) | 900 | [C++20 (GCC 13-64)](https://github.com/jipal5212-wq/CF-DAILY/blob/HEAD/2254/B%20-%20Evanescent/solution.cpp) |
+| 2289B | [Problem from Chebarkul](https://codeforces.com/contest/2289/problem/B) | Unrated | [C++20 (GCC 13-64)](https://github.com/jipal5212-wq/CF-DAILY/blob/HEAD/2289/B%20-%20Problem%20from%20Chebarkul/solution.cpp) |
 
 ### math
 
